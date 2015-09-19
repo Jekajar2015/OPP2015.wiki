@@ -1,5 +1,6 @@
 Ejercicio 2 
-Escriba un programa que lea un número de enteros, separe el número en sus dígitos, e imprima cada digito separado uno de otro por 3 espacios.
+Escriba un programa que lea un número de enteros, separe el número en sus dígitos, e imprima cada digito separado uno de otro por 3 espacios
+
 
 import java.util.Scanner;
 /*
